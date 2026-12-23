@@ -11,7 +11,7 @@ Before guessing Zephyr APIs, Kconfig names, or Devicetree bindings, ground yours
 
 1. **Official Zephyr documentation (`zephyr_docs` MCP)**: Query Kconfig symbol semantics, Devicetree binding rules, subsystem guides (USB, Bluetooth, Networking, Logging, Drivers, Power Management), and migration notes.
 2. **Upstream Zephyr source architecture (`deepwiki` MCP -> `zephyrproject-rtos/zephyr`)**: Trace how upstream subsystems, reference drivers, and board files are wired across C, DTS, and Kconfig.
-3. **Build-accurate local symbols (`fw-context-mcp` MCP, when configured for a build dir)**: Use `compile_commands.json` semantic lookup to trace active `#ifdef` branches, `DT_*` expansions, and callback registrations instead of guessing from raw grep.
+3. **Build-accurate local symbols (`fw_context` / `serena` MCP, when configured for a build dir)**: Use `compile_commands.json` semantic lookup to trace active `#ifdef` branches, `DT_*` expansions, and callback registrations instead of guessing from raw grep.
 4. **Generated build artifacts (ground truth in local workspaces)**:
    - Final resolved Kconfig: `build/zephyr/.config`
    - Final merged Devicetree: `build/zephyr/zephyr.dts`
