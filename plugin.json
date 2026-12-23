@@ -1,0 +1,8 @@
+{
+  "name": "zephyr-dev",
+  "displayName": "Zephyr RTOS Dev",
+  "version": "1.0.0",
+  "description": "Zephyr RTOS engineering skill and Zephyr Docs MCP integration (west builds, Devicetree overlays and bindings, Kconfig resolution, drivers, QEMU/native_sim/twister).",
+  "author": "Noosak",
+  "repository": "https://github.com/Noosak/zephyr-dev"
+}
